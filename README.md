@@ -1,6 +1,6 @@
 # dreemz
 
-A new Flutter project.
+Flutter 3.32.1 • channel stable
 
 ## Getting Started
 
